@@ -49,26 +49,26 @@
     "npm"
   ],
   "dependencies": {
-    "abs": "^1.3.15",
-    "barbe": "^3.0.17",
-    "blah": "^5.4.2",
+    "abs": "^2.0.1",
+    "barbe": "^3.0.18",
+    "blah": "^6.1.4",
     "bug-killer": "^4.4.4",
-    "find-value": "^1.0.13",
-    "gh.js": "^3.2.1",
-    "git-url-parse": "^16.1.0",
-    "map-o": "^2.0.11",
-    "package-json-path": "^1.0.10",
-    "packy": "^1.2.11",
-    "pkg.json": "^2.0.9",
-    "r-json": "^1.3.1",
+    "find-value": "^2.0.1",
+    "gh.js": "^3.2.2",
+    "git-url-parse": "^16.1.1",
+    "map-o": "^2.0.12",
+    "package-json-path": "^1.0.11",
+    "packy": "^1.2.12",
+    "pkg.json": "^2.0.10",
+    "r-json": "^1.3.2",
     "semver": "^7.8.6",
-    "spawno": "^2.1.2",
+    "spawno": "^3.0.0",
     "tilda": "^4.4.17",
-    "ul": "^5.2.16",
-    "w-json": "^1.3.11"
+    "ul": "^7.0.1",
+    "w-json": "^1.3.12"
   },
   "engines": {
-    "node": ">=16"
+    "node": "^20.19.0 || >=22.12.0"
   },
   "devDependencies": {
     "tester": "^2.0.0"
